@@ -72,6 +72,7 @@ def key(value):
     return hashlib.sha1(value.encode("utf-8")).hexdigest()[:16]
 
 
+
 def send_email(subject, body):
     if not EMAIL or not PASSWORD:
         raise RuntimeError("Les secrets Gmail ne sont pas configurés.")
@@ -83,14 +84,22 @@ def send_email(subject, body):
     message.attach(MIMEText(body, "plain", "utf-8"))
 
     context = ssl.create_default_context()
-    with smtplib.SMTP("smtp.gmail.com", 587, timeout=30) as server:
-        server.ehlo()
-        server.starttls(context=context)
-        server.ehlo()
+
+    with smtplib.SMTP_SSL(
+        "smtp.gmail.com",
+        465,
+        timeout=30,
+        context=context
+    ) as server:
         server.login(EMAIL, PASSWORD)
-        server.sendmail(EMAIL, [RECIPIENT], message.as_string())
+        server.sendmail(
+            EMAIL,
+            [RECIPIENT],
+            message.as_string()
+        )
 
     print("Notification Gmail envoyée :", subject)
+
 
 
 def news(query):
