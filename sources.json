@@ -1,0 +1,32 @@
+[
+ {
+  "id": "jobf",
+  "name": "Journal officiel du Burkina Faso (JOBF)",
+  "url": "https://jobf.gov.bf/"
+ },
+ {
+  "id": "legiburkina",
+  "name": "LégiBurkina",
+  "url": "https://www.legiburkina.gov.bf/"
+ },
+ {
+  "id": "abnorm",
+  "name": "ABNORM – arrêtés et normes",
+  "url": "https://abnorm.bf/arretes/"
+ },
+ {
+  "id": "arse",
+  "name": "ARSE",
+  "url": "https://www.arse.bf/"
+ },
+ {
+  "id": "energie",
+  "name": "Ministère de l'Énergie, des Mines et des Carrières",
+  "url": "https://www.energie-mines.gov.bf/"
+ },
+ {
+  "id": "arcop",
+  "name": "ARCOP – commande publique",
+  "url": "https://arcop.bf/"
+ }
+]

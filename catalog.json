@@ -1,0 +1,2224 @@
+[
+ {
+  "id": "c0",
+  "ref": "Loi n°014-2017/AN",
+  "titre": "Loi n°014-2017/AN – Réglementation générale du secteur de l'énergie",
+  "type": "Loi",
+  "dom": "Énergie",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "(\"Loi n°014-2017/AN\" OR \"014-2017\") (modification OR abrogation OR nouveau OR actualisation) \"Burkina Faso\"",
+  "match": [
+   "014-2017"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c1",
+  "ref": "Loi n°027-2007/AN",
+  "titre": "Loi n°027-2007/AN – Réglementation générale du sous-secteur de l'électricité (à vérifier au regard de la loi de 2017)",
+  "type": "Loi",
+  "dom": "Énergie",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "(\"Loi n°027-2007/AN\" OR \"027-2007\") (modification OR abrogation OR nouveau OR actualisation) \"Burkina Faso\"",
+  "match": [
+   "027-2007"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c2",
+  "ref": "Décret n°2004-517/PRES/PM/MCE",
+  "titre": "Décret n°2004-517/PRES/PM/MCE – Statuts de la SONABEL",
+  "type": "Décret",
+  "dom": "Énergie",
+  "prio": "Très élevée",
+  "resp": "Direction générale et finances",
+  "q": "\"Décret n°2004-517/PRES/PM/MCE\" (modification OR abrogation OR nouveau OR actualisation) \"Burkina Faso\"",
+  "match": [
+   "Décret n°2004-517/PRES/PM/MCE"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c3",
+  "ref": "",
+  "titre": "Textes d'application de la loi n°014-2017 – conditions d'exercice des activités énergétiques",
+  "type": "Domaine réglementaire",
+  "dom": "Énergie",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "textes d'application loi 014-2017 énergie \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c4",
+  "ref": "",
+  "titre": "Arrêtés techniques du ministère chargé de l'Énergie – règles techniques de production",
+  "type": "Arrêté",
+  "dom": "Énergie",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "arrêté ministère énergie règles techniques production électricité \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c5",
+  "ref": "",
+  "titre": "Réglementation de l'ARSE – régulation, contrôle et obligations des opérateurs",
+  "type": "Domaine réglementaire",
+  "dom": "Énergie",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "ARSE régulation électricité \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c6",
+  "ref": "",
+  "titre": "Textes relatifs aux tarifs de l'électricité",
+  "type": "Domaine réglementaire",
+  "dom": "Énergie",
+  "prio": "Très élevée",
+  "resp": "Direction commerciale",
+  "q": "tarifs électricité \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c7",
+  "ref": "",
+  "titre": "Textes relatifs aux concessions et autorisations d'exploitation",
+  "type": "Domaine réglementaire",
+  "dom": "Énergie",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "concession autorisation exploitation électricité \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c8",
+  "ref": "",
+  "titre": "Textes sur l'efficacité énergétique",
+  "type": "Domaine réglementaire",
+  "dom": "Énergie et climat",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "efficacité énergétique \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c9",
+  "ref": "",
+  "titre": "Textes sur les énergies renouvelables",
+  "type": "Domaine réglementaire",
+  "dom": "Énergie et climat",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "énergies renouvelables solaire \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c10",
+  "ref": "Loi n°006-2013/AN",
+  "titre": "Loi n°006-2013/AN – Code de l'environnement",
+  "type": "Loi",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "(\"Loi n°006-2013/AN\" OR \"006-2013\") (modification OR abrogation OR nouveau OR actualisation) \"Burkina Faso\"",
+  "match": [
+   "006-2013"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c11",
+  "ref": "Loi n°002-2001/AN",
+  "titre": "Loi n°002-2001/AN – Loi d'orientation relative à la gestion de l'eau",
+  "type": "Loi",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "(\"Loi n°002-2001/AN\" OR \"002-2001\") (modification OR abrogation OR nouveau OR actualisation) \"Burkina Faso\"",
+  "match": [
+   "002-2001"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c12",
+  "ref": "Loi n°058-2009/AN",
+  "titre": "Loi n°058-2009/AN – Taxe parafiscale au profit des agences de l'eau",
+  "type": "Loi",
+  "dom": "Environnement",
+  "prio": "Élevée",
+  "resp": "Direction générale et finances",
+  "q": "(\"Loi n°058-2009/AN\" OR \"058-2009\") (modification OR abrogation OR nouveau OR actualisation) \"Burkina Faso\"",
+  "match": [
+   "058-2009"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c13",
+  "ref": "",
+  "titre": "Décrets d'application du Code de l'environnement – évaluation environnementale et sociale",
+  "type": "Décret",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "décret évaluation environnementale et sociale \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c14",
+  "ref": "",
+  "titre": "Installations classées – autorisation, déclaration et contrôle",
+  "type": "Domaine réglementaire",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "installations classées \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c15",
+  "ref": "",
+  "titre": "Réglementation sur les déchets dangereux",
+  "type": "Domaine réglementaire",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "déchets dangereux \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c16",
+  "ref": "",
+  "titre": "Réglementation sur les déchets industriels",
+  "type": "Domaine réglementaire",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "déchets industriels \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c17",
+  "ref": "",
+  "titre": "Textes sur les rejets liquides – effluents industriels et eaux usées",
+  "type": "Domaine réglementaire",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "rejets liquides effluents \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c18",
+  "ref": "",
+  "titre": "Textes sur les pollutions atmosphériques – émissions des centrales thermiques",
+  "type": "Domaine réglementaire",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "pollution atmosphérique émissions \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c19",
+  "ref": "",
+  "titre": "Textes sur les hydrocarbures et huiles usagées",
+  "type": "Domaine réglementaire",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "huiles usagées hydrocarbures \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c20",
+  "ref": "",
+  "titre": "Textes sur les études d'impact environnemental et social",
+  "type": "Domaine réglementaire",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "étude d'impact environnemental et social \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c21",
+  "ref": "",
+  "titre": "Textes sur les nuisances sonores",
+  "type": "Domaine réglementaire",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "nuisances sonores bruit \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c22",
+  "ref": "",
+  "titre": "Textes sur les produits chimiques dangereux",
+  "type": "Domaine réglementaire",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "produits chimiques dangereux \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c23",
+  "ref": "Loi n°013-2026/ALP du 6 mai 2026",
+  "titre": "Loi n°013-2026/ALP du 6 mai 2026 – Nouveau Code du travail du Burkina Faso (à vérifier ; réexaminer les textes d'application antérieurs)",
+  "type": "Loi",
+  "dom": "Santé et sécurité",
+  "prio": "Très élevée",
+  "resp": "HSE",
+  "q": "(\"Loi n°013-2026/ALP\" OR \"013-2026\") (modification OR abrogation OR nouveau OR actualisation) \"Burkina Faso\"",
+  "match": [
+   "013-2026"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c24",
+  "ref": "Décret n°2011-928/PRES/PM/MFPTSS/MS/MATDS",
+  "titre": "Décret n°2011-928/PRES/PM/MFPTSS/MS/MATDS – Mesures générales d'hygiène et de sécurité sur les lieux de travail",
+  "type": "Décret",
+  "dom": "Santé et sécurité",
+  "prio": "Très élevée",
+  "resp": "HSE",
+  "q": "\"Décret n°2011-928/PRES/PM/MFPTSS/MS/MATDS\" (modification OR abrogation OR nouveau OR actualisation) \"Burkina Faso\"",
+  "match": [
+   "Décret n°2011-928/PRES/PM/MFPTSS/MS/MATDS"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c25",
+  "ref": "",
+  "titre": "Comités de sécurité et de santé au travail",
+  "type": "Domaine réglementaire",
+  "dom": "Santé et sécurité",
+  "prio": "Très élevée",
+  "resp": "HSE",
+  "q": "comité santé sécurité au travail \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c26",
+  "ref": "",
+  "titre": "Services de santé au travail – surveillance médicale des travailleurs",
+  "type": "Domaine réglementaire",
+  "dom": "Santé et sécurité",
+  "prio": "Très élevée",
+  "resp": "HSE",
+  "q": "service de santé au travail \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c27",
+  "ref": "",
+  "titre": "Accidents du travail – déclaration, prévention et réparation",
+  "type": "Domaine réglementaire",
+  "dom": "Santé et sécurité",
+  "prio": "Très élevée",
+  "resp": "HSE",
+  "q": "accidents du travail \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c28",
+  "ref": "",
+  "titre": "Maladies professionnelles",
+  "type": "Domaine réglementaire",
+  "dom": "Santé et sécurité",
+  "prio": "Très élevée",
+  "resp": "HSE",
+  "q": "maladies professionnelles \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c29",
+  "ref": "",
+  "titre": "Travaux dangereux – conditions d'exécution et protection",
+  "type": "Domaine réglementaire",
+  "dom": "Santé et sécurité",
+  "prio": "Très élevée",
+  "resp": "HSE",
+  "q": "travaux dangereux \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c30",
+  "ref": "",
+  "titre": "Équipements de protection individuelle (EPI)",
+  "type": "Domaine réglementaire",
+  "dom": "Santé et sécurité",
+  "prio": "Très élevée",
+  "resp": "HSE",
+  "q": "équipements de protection individuelle \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c31",
+  "ref": "",
+  "titre": "Prévention des incendies – équipements et évacuation",
+  "type": "Domaine réglementaire",
+  "dom": "Santé et sécurité",
+  "prio": "Très élevée",
+  "resp": "HSE",
+  "q": "prévention incendie \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c32",
+  "ref": "",
+  "titre": "Règles techniques nationales de production électrique",
+  "type": "Domaine réglementaire",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "règles techniques production électricité \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c33",
+  "ref": "",
+  "titre": "Règles techniques de transport électrique – lignes haute tension et postes",
+  "type": "Domaine réglementaire",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "transport électricité haute tension \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c34",
+  "ref": "",
+  "titre": "Règles techniques de distribution – réseaux moyenne et basse tension",
+  "type": "Domaine réglementaire",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "distribution électricité réseaux \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c35",
+  "ref": "",
+  "titre": "Réglementation des installations électriques",
+  "type": "Domaine réglementaire",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "installations électriques \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c36",
+  "ref": "",
+  "titre": "Contrôles techniques des installations et équipements",
+  "type": "Domaine réglementaire",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "contrôle technique installations électriques \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c37",
+  "ref": "",
+  "titre": "Métrologie légale – contrôle des compteurs et instruments de mesure",
+  "type": "Domaine réglementaire",
+  "dom": "Métrologie et laboratoire",
+  "prio": "Très élevée",
+  "resp": "Laboratoire et services techniques",
+  "q": "métrologie légale compteurs \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c38",
+  "ref": "",
+  "titre": "Équipements sous pression – réservoirs, chaudières",
+  "type": "Domaine réglementaire",
+  "dom": "Équipements et incendie",
+  "prio": "Élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "équipements sous pression \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c39",
+  "ref": "",
+  "titre": "Réglementation incendie – bâtiments, centrales et postes",
+  "type": "Domaine réglementaire",
+  "dom": "Équipements et incendie",
+  "prio": "Élevée",
+  "resp": "HSE",
+  "q": "réglementation incendie bâtiments \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c40",
+  "ref": "",
+  "titre": "Création et organisation de l'ABNORM – normalisation nationale",
+  "type": "Domaine réglementaire",
+  "dom": "Normalisation",
+  "prio": "Très élevée",
+  "resp": "Management Qualité",
+  "q": "ABNORM normalisation \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c41",
+  "ref": "",
+  "titre": "Décrets fixant les modalités d'élaboration et d'application des normes – homologation",
+  "type": "Décret",
+  "dom": "Normalisation",
+  "prio": "Très élevée",
+  "resp": "Management Qualité",
+  "q": "homologation normes ABNORM \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c42",
+  "ref": "",
+  "titre": "Certification des produits et systèmes",
+  "type": "Domaine réglementaire",
+  "dom": "Management qualité",
+  "prio": "Très élevée",
+  "resp": "Management Qualité",
+  "q": "certification ABNORM \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c43",
+  "ref": "",
+  "titre": "Étalonnage – fiabilité des instruments de mesure",
+  "type": "Domaine réglementaire",
+  "dom": "Métrologie et laboratoire",
+  "prio": "Élevée",
+  "resp": "Laboratoire et services techniques",
+  "q": "étalonnage instruments de mesure \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c44",
+  "ref": "",
+  "titre": "Contrôle de conformité des équipements et matériels",
+  "type": "Domaine réglementaire",
+  "dom": "Management qualité",
+  "prio": "Très élevée",
+  "resp": "Management Qualité",
+  "q": "contrôle de conformité équipements \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c45",
+  "ref": "ISO 9001",
+  "titre": "ISO 9001 – Systèmes de management de la qualité",
+  "type": "Norme ISO",
+  "dom": "Management qualité",
+  "prio": "Très élevée",
+  "resp": "Management Qualité",
+  "q": "\"ISO 9001\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 9001"
+  ],
+  "version": "2015",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c46",
+  "ref": "ISO 9000",
+  "titre": "ISO 9000 – Principes essentiels et vocabulaire",
+  "type": "Norme ISO",
+  "dom": "Management qualité",
+  "prio": "Élevée",
+  "resp": "Management Qualité",
+  "q": "\"ISO 9000\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 9000"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c47",
+  "ref": "ISO 9004",
+  "titre": "ISO 9004 – Management de la qualité et performance durable",
+  "type": "Norme ISO",
+  "dom": "Management qualité",
+  "prio": "Élevée",
+  "resp": "Management Qualité",
+  "q": "\"ISO 9004\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 9004"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c48",
+  "ref": "ISO 19011",
+  "titre": "ISO 19011 – Lignes directrices pour l'audit des systèmes de management",
+  "type": "Norme ISO",
+  "dom": "Management qualité",
+  "prio": "Élevée",
+  "resp": "Management Qualité",
+  "q": "\"ISO 19011\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 19011"
+  ],
+  "version": "2018",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c49",
+  "ref": "ISO 10002",
+  "titre": "ISO 10002 – Traitement des réclamations clients",
+  "type": "Norme ISO",
+  "dom": "Management qualité",
+  "prio": "Élevée",
+  "resp": "Management Qualité",
+  "q": "\"ISO 10002\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 10002"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c50",
+  "ref": "ISO 10004",
+  "titre": "ISO 10004 – Surveillance de la satisfaction client",
+  "type": "Norme ISO",
+  "dom": "Management qualité",
+  "prio": "Élevée",
+  "resp": "Management Qualité",
+  "q": "\"ISO 10004\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 10004"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c51",
+  "ref": "ISO 10005",
+  "titre": "ISO 10005 – Plans qualité",
+  "type": "Norme ISO",
+  "dom": "Management qualité",
+  "prio": "Élevée",
+  "resp": "Management Qualité",
+  "q": "\"ISO 10005\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 10005"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c52",
+  "ref": "ISO 10012",
+  "titre": "ISO 10012 – Management des systèmes de mesure",
+  "type": "Norme ISO",
+  "dom": "Métrologie et laboratoire",
+  "prio": "Élevée",
+  "resp": "Laboratoire et services techniques",
+  "q": "\"ISO 10012\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 10012"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c53",
+  "ref": "ISO 14001",
+  "titre": "ISO 14001 – Système de management environnemental",
+  "type": "Norme ISO",
+  "dom": "Environnement",
+  "prio": "Très élevée",
+  "resp": "Environnement",
+  "q": "\"ISO 14001\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 14001"
+  ],
+  "version": "2015",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c54",
+  "ref": "ISO 14004",
+  "titre": "ISO 14004 – Lignes directrices pour le management environnemental",
+  "type": "Norme ISO",
+  "dom": "Environnement",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "\"ISO 14004\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 14004"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c55",
+  "ref": "ISO 14031",
+  "titre": "ISO 14031 – Évaluation de la performance environnementale",
+  "type": "Norme ISO",
+  "dom": "Environnement",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "\"ISO 14031\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 14031"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c56",
+  "ref": "ISO 14040",
+  "titre": "ISO 14040 – Analyse du cycle de vie – principes et cadre",
+  "type": "Norme ISO",
+  "dom": "Environnement",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "\"ISO 14040\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 14040"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c57",
+  "ref": "ISO 14044",
+  "titre": "ISO 14044 – Analyse du cycle de vie – exigences et lignes directrices",
+  "type": "Norme ISO",
+  "dom": "Environnement",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "\"ISO 14044\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 14044"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c58",
+  "ref": "ISO 14064-1",
+  "titre": "ISO 14064-1 – Quantification des émissions de gaz à effet de serre",
+  "type": "Norme ISO",
+  "dom": "Énergie et climat",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "\"ISO 14064-1\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 14064-1"
+  ],
+  "version": "2018",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c59",
+  "ref": "ISO 14064-2",
+  "titre": "ISO 14064-2 – Quantification des réductions d'émissions des projets",
+  "type": "Norme ISO",
+  "dom": "Énergie et climat",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "\"ISO 14064-2\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 14064-2"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c60",
+  "ref": "ISO 14067",
+  "titre": "ISO 14067 – Empreinte carbone des produits",
+  "type": "Norme ISO",
+  "dom": "Énergie et climat",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "\"ISO 14067\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 14067"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c61",
+  "ref": "ISO 14046",
+  "titre": "ISO 14046 – Empreinte eau",
+  "type": "Norme ISO",
+  "dom": "Environnement",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "\"ISO 14046\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 14046"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c62",
+  "ref": "ISO 14020",
+  "titre": "ISO 14020 – Déclarations environnementales",
+  "type": "Norme ISO",
+  "dom": "Environnement",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "\"ISO 14020\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 14020"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c63",
+  "ref": "ISO 45001",
+  "titre": "ISO 45001 – Système de management de la santé et sécurité au travail",
+  "type": "Norme ISO",
+  "dom": "Santé et sécurité",
+  "prio": "Très élevée",
+  "resp": "HSE",
+  "q": "\"ISO 45001\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 45001"
+  ],
+  "version": "2018",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c64",
+  "ref": "ISO 45002",
+  "titre": "ISO 45002 – Lignes directrices de mise en œuvre d'ISO 45001",
+  "type": "Norme ISO",
+  "dom": "Santé et sécurité",
+  "prio": "Élevée",
+  "resp": "HSE",
+  "q": "\"ISO 45002\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 45002"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c65",
+  "ref": "ISO 45003",
+  "titre": "ISO 45003 – Santé et sécurité psychologiques au travail",
+  "type": "Norme ISO",
+  "dom": "Santé et sécurité",
+  "prio": "Élevée",
+  "resp": "HSE",
+  "q": "\"ISO 45003\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 45003"
+  ],
+  "version": "2021",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c66",
+  "ref": "ISO 45004",
+  "titre": "ISO 45004 – Évaluation de la performance SST",
+  "type": "Norme ISO",
+  "dom": "Santé et sécurité",
+  "prio": "Élevée",
+  "resp": "HSE",
+  "q": "\"ISO 45004\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 45004"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c67",
+  "ref": "ISO 31000",
+  "titre": "ISO 31000 – Management du risque",
+  "type": "Norme ISO",
+  "dom": "Santé et sécurité",
+  "prio": "Élevée",
+  "resp": "Management Qualité",
+  "q": "\"ISO 31000\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 31000"
+  ],
+  "version": "2018",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c68",
+  "ref": "ISO 22320",
+  "titre": "ISO 22320 – Management des urgences",
+  "type": "Norme ISO",
+  "dom": "Santé et sécurité",
+  "prio": "Élevée",
+  "resp": "HSE",
+  "q": "\"ISO 22320\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 22320"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c69",
+  "ref": "ISO 22301",
+  "titre": "ISO 22301 – Continuité d'activité",
+  "type": "Norme ISO",
+  "dom": "Santé et sécurité",
+  "prio": "Élevée",
+  "resp": "Management Qualité",
+  "q": "\"ISO 22301\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 22301"
+  ],
+  "version": "2019",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c70",
+  "ref": "ISO 50001",
+  "titre": "ISO 50001 – Système de management de l'énergie",
+  "type": "Norme ISO",
+  "dom": "Énergie et climat",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"ISO 50001\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 50001"
+  ],
+  "version": "2018",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c71",
+  "ref": "ISO 50002",
+  "titre": "ISO 50002 – Audits énergétiques",
+  "type": "Norme ISO",
+  "dom": "Énergie et climat",
+  "prio": "Élevée",
+  "resp": "Direction technique",
+  "q": "\"ISO 50002\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 50002"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c72",
+  "ref": "ISO 50006",
+  "titre": "ISO 50006 – Indicateurs de performance énergétique",
+  "type": "Norme ISO",
+  "dom": "Énergie et climat",
+  "prio": "Élevée",
+  "resp": "Direction technique",
+  "q": "\"ISO 50006\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 50006"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c73",
+  "ref": "ISO 50015",
+  "titre": "ISO 50015 – Mesure et vérification de la performance énergétique",
+  "type": "Norme ISO",
+  "dom": "Énergie et climat",
+  "prio": "Élevée",
+  "resp": "Direction technique",
+  "q": "\"ISO 50015\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 50015"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c74",
+  "ref": "ISO 50004",
+  "titre": "ISO 50004 – Guide de mise en œuvre et de maintenance d'un système de management de l'énergie",
+  "type": "Norme ISO",
+  "dom": "Énergie et climat",
+  "prio": "Élevée",
+  "resp": "Direction technique",
+  "q": "\"ISO 50004\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 50004"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c75",
+  "ref": "ISO 55000",
+  "titre": "ISO 55000 – Management des actifs – vocabulaire, principes et aperçu",
+  "type": "Norme ISO",
+  "dom": "Management des actifs",
+  "prio": "Élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "\"ISO 55000\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 55000"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c76",
+  "ref": "ISO 55001",
+  "titre": "ISO 55001 – Système de management des actifs",
+  "type": "Norme ISO",
+  "dom": "Management des actifs",
+  "prio": "Élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "\"ISO 55001\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 55001"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c77",
+  "ref": "ISO 55002",
+  "titre": "ISO 55002 – Lignes directrices pour l'application d'ISO 55001",
+  "type": "Norme ISO",
+  "dom": "Management des actifs",
+  "prio": "Élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "\"ISO 55002\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 55002"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c78",
+  "ref": "ISO 41001",
+  "titre": "ISO 41001 – Management des installations (Facility Management)",
+  "type": "Norme ISO",
+  "dom": "Management des actifs",
+  "prio": "Élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "\"ISO 41001\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 41001"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c79",
+  "ref": "ISO/IEC 27001",
+  "titre": "ISO/IEC 27001 – Management de la sécurité de l'information",
+  "type": "Norme ISO",
+  "dom": "Informatique et données",
+  "prio": "Élevée",
+  "resp": "Direction informatique",
+  "q": "\"ISO/IEC 27001\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO/IEC 27001"
+  ],
+  "version": "2022",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c80",
+  "ref": "ISO/IEC 27002",
+  "titre": "ISO/IEC 27002 – Mesures de sécurité de l'information",
+  "type": "Norme ISO",
+  "dom": "Informatique et données",
+  "prio": "Élevée",
+  "resp": "Direction informatique",
+  "q": "\"ISO/IEC 27002\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO/IEC 27002"
+  ],
+  "version": "2022",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c81",
+  "ref": "ISO/IEC 27005",
+  "titre": "ISO/IEC 27005 – Gestion des risques liés à la sécurité de l'information",
+  "type": "Norme ISO",
+  "dom": "Informatique et données",
+  "prio": "Élevée",
+  "resp": "Direction informatique",
+  "q": "\"ISO/IEC 27005\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO/IEC 27005"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c82",
+  "ref": "ISO/IEC 27701",
+  "titre": "ISO/IEC 27701 – Management des informations relatives à la vie privée",
+  "type": "Norme ISO",
+  "dom": "Informatique et données",
+  "prio": "Élevée",
+  "resp": "Direction informatique",
+  "q": "\"ISO/IEC 27701\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO/IEC 27701"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c83",
+  "ref": "ISO/IEC 17025",
+  "titre": "ISO/IEC 17025 – Compétence des laboratoires d'essais et d'étalonnage",
+  "type": "Norme ISO",
+  "dom": "Métrologie et laboratoire",
+  "prio": "Élevée",
+  "resp": "Laboratoire et services techniques",
+  "q": "\"ISO/IEC 17025\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO/IEC 17025"
+  ],
+  "version": "2017",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c84",
+  "ref": "ISO/IEC 17020",
+  "titre": "ISO/IEC 17020 – Fonctionnement des organismes d'inspection",
+  "type": "Norme ISO",
+  "dom": "Métrologie et laboratoire",
+  "prio": "Élevée",
+  "resp": "Laboratoire et services techniques",
+  "q": "\"ISO/IEC 17020\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO/IEC 17020"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c85",
+  "ref": "ISO/IEC 17024",
+  "titre": "ISO/IEC 17024 – Certification des personnes",
+  "type": "Norme ISO",
+  "dom": "Métrologie et laboratoire",
+  "prio": "Élevée",
+  "resp": "Laboratoire et services techniques",
+  "q": "\"ISO/IEC 17024\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO/IEC 17024"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c86",
+  "ref": "IEC 60038",
+  "titre": "IEC 60038 – Tensions normalisées",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60038\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60038"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c87",
+  "ref": "IEC 60076",
+  "titre": "IEC 60076 – Transformateurs de puissance",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60076\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60076"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c88",
+  "ref": "IEC 60071",
+  "titre": "IEC 60071 – Coordination de l'isolement",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60071\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60071"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c89",
+  "ref": "IEC 60255",
+  "titre": "IEC 60255 – Relais de mesure et équipements de protection",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60255\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60255"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c90",
+  "ref": "IEC 60269",
+  "titre": "IEC 60269 – Fusibles basse tension",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60269\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60269"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c91",
+  "ref": "IEC 60364",
+  "titre": "IEC 60364 – Installations électriques basse tension",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60364\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60364"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c92",
+  "ref": "IEC 60529",
+  "titre": "IEC 60529 – Degrés de protection IP",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60529\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60529"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c93",
+  "ref": "IEC 60617",
+  "titre": "IEC 60617 – Symboles graphiques pour schémas électriques",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60617\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60617"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c94",
+  "ref": "IEC 60870",
+  "titre": "IEC 60870 – Équipements et systèmes de téléconduite",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60870\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60870"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c95",
+  "ref": "IEC 61000",
+  "titre": "IEC 61000 – Compatibilité électromagnétique",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 61000\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 61000"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c96",
+  "ref": "IEC 61850",
+  "titre": "IEC 61850 – Réseaux et systèmes de communication pour l'automatisation des réseaux électriques",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 61850\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 61850"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c97",
+  "ref": "IEC 61936-1",
+  "titre": "IEC 61936-1 – Installations électriques de puissance de tension supérieure à 1 kV",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 61936-1\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 61936-1"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c98",
+  "ref": "IEC 62271",
+  "titre": "IEC 62271 – Appareillage à haute tension",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 62271\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 62271"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c99",
+  "ref": "IEC 62305",
+  "titre": "IEC 62305 – Protection contre la foudre",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 62305\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 62305"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c100",
+  "ref": "IEC 62443",
+  "titre": "IEC 62443 – Cybersécurité des systèmes d'automatisation et de contrôle industriels",
+  "type": "Norme IEC / CEI",
+  "dom": "Informatique et données",
+  "prio": "Très élevée",
+  "resp": "Direction informatique",
+  "q": "\"IEC 62443\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 62443"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c101",
+  "ref": "IEC 60502",
+  "titre": "IEC 60502 – Câbles d'énergie à isolation extrudée",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60502\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60502"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c102",
+  "ref": "IEC 60287",
+  "titre": "IEC 60287 – Calcul de l'intensité admissible des câbles électriques",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60287\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60287"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c103",
+  "ref": "IEC 60840",
+  "titre": "IEC 60840 – Câbles d'énergie pour tensions assignées élevées",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 60840\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 60840"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c104",
+  "ref": "IEC 62040",
+  "titre": "IEC 62040 – Alimentations sans interruption (ASI/UPS)",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 62040\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 62040"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c105",
+  "ref": "IEC 62257",
+  "titre": "IEC 62257 – Petits systèmes à énergie renouvelable et systèmes hybrides",
+  "type": "Norme IEC / CEI",
+  "dom": "Électricité",
+  "prio": "Très élevée",
+  "resp": "Direction technique",
+  "q": "\"IEC 62257\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "IEC 62257"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c106",
+  "ref": "ISO 12100",
+  "titre": "ISO 12100 – Sécurité des machines – principes de conception",
+  "type": "Norme ISO",
+  "dom": "Équipements et incendie",
+  "prio": "Élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "\"ISO 12100\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 12100"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c107",
+  "ref": "ISO 13849",
+  "titre": "ISO 13849 – Parties des systèmes de commande relatives à la sécurité",
+  "type": "Norme ISO",
+  "dom": "Équipements et incendie",
+  "prio": "Élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "\"ISO 13849\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 13849"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c108",
+  "ref": "ISO 7010",
+  "titre": "ISO 7010 – Symboles graphiques de sécurité",
+  "type": "Norme ISO",
+  "dom": "Équipements et incendie",
+  "prio": "Élevée",
+  "resp": "HSE",
+  "q": "\"ISO 7010\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 7010"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c109",
+  "ref": "ISO 3864",
+  "titre": "ISO 3864 – Couleurs et signaux de sécurité",
+  "type": "Norme ISO",
+  "dom": "Équipements et incendie",
+  "prio": "Élevée",
+  "resp": "HSE",
+  "q": "\"ISO 3864\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 3864"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c110",
+  "ref": "ISO 11601",
+  "titre": "ISO 11601 – Extincteurs sur roues",
+  "type": "Norme ISO",
+  "dom": "Équipements et incendie",
+  "prio": "Élevée",
+  "resp": "HSE",
+  "q": "\"ISO 11601\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 11601"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c111",
+  "ref": "ISO 7165",
+  "titre": "ISO 7165 – Extincteurs portatifs",
+  "type": "Norme ISO",
+  "dom": "Équipements et incendie",
+  "prio": "Élevée",
+  "resp": "HSE",
+  "q": "\"ISO 7165\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "ISO 7165"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c112",
+  "ref": "NF C 18-510",
+  "titre": "NF C 18-510 – Opérations sur les ouvrages et installations électriques et dans un environnement électrique",
+  "type": "Norme NF / EN",
+  "dom": "Électricité",
+  "prio": "Élevée",
+  "resp": "HSE",
+  "q": "\"NF C 18-510\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "NF C 18-510"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c113",
+  "ref": "NF EN 50110-1",
+  "titre": "NF EN 50110-1 – Exploitation des installations électriques",
+  "type": "Norme NF / EN",
+  "dom": "Électricité",
+  "prio": "Élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "\"NF EN 50110-1\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "NF EN 50110-1"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c114",
+  "ref": "EN 50522",
+  "titre": "EN 50522 – Mise à la terre des installations électriques de puissance de tension supérieure à 1 kV",
+  "type": "Norme NF / EN",
+  "dom": "Électricité",
+  "prio": "Élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "\"EN 50522\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "EN 50522"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c115",
+  "ref": "EN 50160",
+  "titre": "EN 50160 – Caractéristiques de la tension fournie par les réseaux publics de distribution d'électricité",
+  "type": "Norme NF / EN",
+  "dom": "Électricité",
+  "prio": "Élevée",
+  "resp": "Exploitation et maintenance",
+  "q": "\"EN 50160\" (révision OR amendement OR \"nouvelle édition\" OR publication)",
+  "match": [
+   "EN 50160"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c116",
+  "ref": "Loi n°025/99/AN du 16 novembre 1999",
+  "titre": "Loi n°025/99/AN du 16 novembre 1999 – Régime général des sociétés à capitaux publics (à vérifier au regard des textes modificatifs et de remplacement)",
+  "type": "Loi",
+  "dom": "Gouvernance et finances",
+  "prio": "Élevée",
+  "resp": "Direction générale et finances",
+  "q": "\"Loi n°025/99/AN\" (modification OR abrogation OR nouveau OR actualisation) \"Burkina Faso\"",
+  "match": [
+   "Loi n°025/99/AN"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c117",
+  "ref": "",
+  "titre": "Statuts et règlement intérieur de la SONABEL",
+  "type": "Domaine réglementaire",
+  "dom": "Gouvernance et finances",
+  "prio": "Élevée",
+  "resp": "Direction générale et finances",
+  "q": "statuts SONABEL \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c118",
+  "ref": "",
+  "titre": "Acte uniforme OHADA – droit des sociétés commerciales et du GIE",
+  "type": "Convention / régional",
+  "dom": "Gouvernance et finances",
+  "prio": "Élevée",
+  "resp": "Direction générale et finances",
+  "q": "OHADA acte uniforme droit des sociétés commerciales GIE (ratification OR amendement OR révision OR nouvelle)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c119",
+  "ref": "",
+  "titre": "Acte uniforme OHADA – droit comptable et information financière",
+  "type": "Convention / régional",
+  "dom": "Gouvernance et finances",
+  "prio": "Élevée",
+  "resp": "Direction générale et finances",
+  "q": "OHADA acte uniforme droit comptable information financière (ratification OR amendement OR révision OR nouvelle)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c120",
+  "ref": "Loi n°005-2024/ALT",
+  "titre": "Loi n°005-2024/ALT – Réglementation générale de la commande publique",
+  "type": "Loi",
+  "dom": "Gouvernance et finances",
+  "prio": "Élevée",
+  "resp": "Approvisionnement et marchés",
+  "q": "(\"Loi n°005-2024/ALT\" OR \"005-2024\") (modification OR abrogation OR nouveau OR actualisation) \"Burkina Faso\"",
+  "match": [
+   "005-2024"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c121",
+  "ref": "",
+  "titre": "Textes d'application de la commande publique",
+  "type": "Domaine réglementaire",
+  "dom": "Gouvernance et finances",
+  "prio": "Élevée",
+  "resp": "Approvisionnement et marchés",
+  "q": "commande publique décret marchés publics \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c122",
+  "ref": "Loi n°032-2021/AN",
+  "titre": "Loi n°032-2021/AN – Partenariats public-privé (modifiée notamment par la loi n°020-2024/ALT)",
+  "type": "Loi",
+  "dom": "Gouvernance et finances",
+  "prio": "Élevée",
+  "resp": "Direction générale et finances",
+  "q": "(\"Loi n°032-2021/AN\" OR \"032-2021\") (modification OR abrogation OR nouveau OR actualisation) \"Burkina Faso\"",
+  "match": [
+   "032-2021"
+  ],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c123",
+  "ref": "",
+  "titre": "Prévention et répression de la corruption",
+  "type": "Domaine réglementaire",
+  "dom": "Gouvernance et finances",
+  "prio": "Élevée",
+  "resp": "Direction générale et finances",
+  "q": "corruption prévention répression \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c124",
+  "ref": "",
+  "titre": "Code général des impôts",
+  "type": "Domaine réglementaire",
+  "dom": "Gouvernance et finances",
+  "prio": "Élevée",
+  "resp": "Direction générale et finances",
+  "q": "code général des impôts \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c125",
+  "ref": "",
+  "titre": "Réglementation douanière – importation des équipements et matériels",
+  "type": "Domaine réglementaire",
+  "dom": "Gouvernance et finances",
+  "prio": "Élevée",
+  "resp": "Approvisionnement et marchés",
+  "q": "douane importation équipements \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c126",
+  "ref": "",
+  "titre": "Branchements électriques – conditions de raccordement des clients",
+  "type": "Domaine réglementaire",
+  "dom": "Clientèle",
+  "prio": "Élevée",
+  "resp": "Direction commerciale",
+  "q": "branchement électrique raccordement \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c127",
+  "ref": "",
+  "titre": "Compteurs électriques – comptage et mesure de l'énergie",
+  "type": "Domaine réglementaire",
+  "dom": "Clientèle",
+  "prio": "Élevée",
+  "resp": "Direction commerciale",
+  "q": "compteurs électriques comptage \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c128",
+  "ref": "",
+  "titre": "Facturation de l'électricité et régularisation",
+  "type": "Domaine réglementaire",
+  "dom": "Clientèle",
+  "prio": "Élevée",
+  "resp": "Direction commerciale",
+  "q": "facturation électricité \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c129",
+  "ref": "",
+  "titre": "Réclamations des consommateurs",
+  "type": "Domaine réglementaire",
+  "dom": "Clientèle",
+  "prio": "Élevée",
+  "resp": "Direction commerciale",
+  "q": "réclamations consommateurs \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c130",
+  "ref": "",
+  "titre": "Protection des consommateurs – droits et obligations des fournisseurs",
+  "type": "Domaine réglementaire",
+  "dom": "Clientèle",
+  "prio": "Élevée",
+  "resp": "Direction commerciale",
+  "q": "protection des consommateurs \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c131",
+  "ref": "",
+  "titre": "Qualité de service – continuité et qualité de fourniture",
+  "type": "Domaine réglementaire",
+  "dom": "Clientèle",
+  "prio": "Élevée",
+  "resp": "Direction commerciale",
+  "q": "qualité de service électricité \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c132",
+  "ref": "",
+  "titre": "Interruptions de fourniture – coupure et rétablissement",
+  "type": "Domaine réglementaire",
+  "dom": "Clientèle",
+  "prio": "Élevée",
+  "resp": "Direction commerciale",
+  "q": "interruption fourniture électricité coupure \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c133",
+  "ref": "",
+  "titre": "Protection des données à caractère personnel (CIL)",
+  "type": "Domaine réglementaire",
+  "dom": "Informatique et données",
+  "prio": "Élevée",
+  "resp": "Direction informatique",
+  "q": "protection des données à caractère personnel CIL \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c134",
+  "ref": "",
+  "titre": "Cybersécurité",
+  "type": "Domaine réglementaire",
+  "dom": "Informatique et données",
+  "prio": "Élevée",
+  "resp": "Direction informatique",
+  "q": "cybersécurité \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c135",
+  "ref": "",
+  "titre": "Transactions électroniques",
+  "type": "Domaine réglementaire",
+  "dom": "Informatique et données",
+  "prio": "Élevée",
+  "resp": "Direction informatique",
+  "q": "transactions électroniques \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c136",
+  "ref": "",
+  "titre": "Cybercriminalité",
+  "type": "Domaine réglementaire",
+  "dom": "Informatique et données",
+  "prio": "Élevée",
+  "resp": "Direction informatique",
+  "q": "cybercriminalité \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c137",
+  "ref": "",
+  "titre": "Conservation et archivage des documents",
+  "type": "Domaine réglementaire",
+  "dom": "Informatique et données",
+  "prio": "Élevée",
+  "resp": "Direction informatique",
+  "q": "archivage conservation des documents \"Burkina Faso\" (loi OR décret OR arrêté OR modification OR nouveau)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c138",
+  "ref": "",
+  "titre": "Convention-cadre des Nations unies sur les changements climatiques",
+  "type": "Convention / régional",
+  "dom": "Conventions internationales",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "CCNUCC convention-cadre changements climatiques (ratification OR amendement OR révision OR nouvelle)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c139",
+  "ref": "",
+  "titre": "Accord de Paris de 2015",
+  "type": "Convention / régional",
+  "dom": "Conventions internationales",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "Accord de Paris climat (ratification OR amendement OR révision OR nouvelle)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c140",
+  "ref": "",
+  "titre": "Convention de Bâle – déchets dangereux",
+  "type": "Convention / régional",
+  "dom": "Conventions internationales",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "convention de Bâle déchets dangereux (ratification OR amendement OR révision OR nouvelle)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c141",
+  "ref": "",
+  "titre": "Convention de Stockholm – polluants organiques persistants",
+  "type": "Convention / régional",
+  "dom": "Conventions internationales",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "convention de Stockholm polluants organiques persistants (ratification OR amendement OR révision OR nouvelle)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c142",
+  "ref": "",
+  "titre": "Convention de Minamata – mercure",
+  "type": "Convention / régional",
+  "dom": "Conventions internationales",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "convention de Minamata mercure (ratification OR amendement OR révision OR nouvelle)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c143",
+  "ref": "",
+  "titre": "Convention de Bamako – déchets dangereux en Afrique",
+  "type": "Convention / régional",
+  "dom": "Conventions internationales",
+  "prio": "Élevée",
+  "resp": "Environnement",
+  "q": "convention de Bamako déchets dangereux (ratification OR amendement OR révision OR nouvelle)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c144",
+  "ref": "",
+  "titre": "Directives et règlements UEMOA – énergie, environnement, fiscalité",
+  "type": "Convention / régional",
+  "dom": "Conventions internationales",
+  "prio": "Élevée",
+  "resp": "Direction générale et finances",
+  "q": "UEMOA directive règlement énergie (ratification OR amendement OR révision OR nouvelle)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c145",
+  "ref": "",
+  "titre": "Cadre réglementaire CEDEAO – intégration énergétique régionale",
+  "type": "Convention / régional",
+  "dom": "Conventions internationales",
+  "prio": "Élevée",
+  "resp": "Direction technique",
+  "q": "CEDEAO énergie règlement (ratification OR amendement OR révision OR nouvelle)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ },
+ {
+  "id": "c146",
+  "ref": "",
+  "titre": "Règles du West African Power Pool (WAPP)",
+  "type": "Convention / régional",
+  "dom": "Conventions internationales",
+  "prio": "Élevée",
+  "resp": "Direction technique",
+  "q": "West African Power Pool WAPP règles (ratification OR amendement OR révision OR nouvelle)",
+  "match": [],
+  "version": "",
+  "url": "",
+  "note": ""
+ }
+]

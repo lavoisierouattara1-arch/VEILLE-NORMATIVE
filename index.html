@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f5f4d">
+<title>Veille réglementaire</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{--bg:#f6f7f4;--card:#fff;--ink:#17231f;--mut:#5c6b65;--line:#dfe4de;--pri:#0f5f4d;--bad:#b3261e;--warn:#c77d0a;--ok:#1b7a3d;--soft:#e8f1ed}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1714;--card:#18221e;--ink:#e8efeb;--mut:#9aaba3;--line:#2b3a34;--pri:#4cc2a1;--bad:#ff8a80;--warn:#f0b14a;--ok:#6fd48f;--soft:#1f2f29}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+header{background:var(--pri);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:2}
+@media(prefers-color-scheme:dark){header{color:#06231b}}
+h1{margin:0;font-size:18px}header small{opacity:.85}
+nav{display:flex;background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:58px;z-index:1}
+nav button{flex:1;padding:12px 4px;background:none;border:0;border-bottom:3px solid transparent;font:inherit;font-weight:600;color:var(--mut)}
+nav button[aria-selected=true]{color:var(--pri);border-color:var(--pri)}
+main{max-width:900px;margin:0 auto;padding:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
+.card.new{border-left:5px solid var(--bad)}.card.edition{border-left:5px solid var(--warn)}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:700;background:var(--soft);color:var(--pri);margin-right:4px}
+.tag.bad{color:var(--bad)}.tag.warn{color:var(--warn)}.tag.ok{color:var(--ok)}
+.mut{color:var(--mut);font-size:13px}
+a.btn,button.btn{display:inline-block;background:var(--pri);color:#fff;border:0;border-radius:8px;padding:8px 12px;font:inherit;font-weight:600;text-decoration:none}
+@media(prefers-color-scheme:dark){a.btn,button.btn{color:#06231b}}
+button.sec{background:var(--soft);color:var(--pri)}
+input,select{width:100%;font:inherit;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin-bottom:8px}
+.hide{display:none}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+h3{margin:0 0 4px;font-size:15px}
+</style>
+</head>
+<body>
+<header><h1>Veille réglementaire et normative</h1><small id="gen">Chargement…</small></header>
+<nav id="tabs"><button data-t="new" aria-selected="true">Nouveautés <span id="badge"></span></button><button data-t="ref">Référentiel</button><button data-t="src">Sources</button></nav>
+<main>
+<section id="p-new"></section>
+<section id="p-ref" class="hide">
+  <input id="q" type="search" placeholder="Rechercher un texte, une norme…">
+  <select id="fd"></select>
+  <div id="refList"></div>
+</section>
+<section id="p-src" class="hide"></section>
+</main>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let CAT=[],SRC=[],UPD={updates:[]},READ=new Set();
+try{READ=new Set(JSON.parse(localStorage.getItem("read")||"[]"))}catch(e){}
+const saveRead=()=>{try{localStorage.setItem("read",JSON.stringify([...READ]))}catch(e){}};
+const fmt=d=>d?new Date(d).toLocaleDateString("fr-FR"):"—";
+async function j(u){const r=await fetch(u+"?t="+Date.now());if(!r.ok)throw new Error(u);return r.json()}
+async function init(){
+  try{[CAT,SRC,UPD]=await Promise.all([j("data/catalog.json"),j("data/sources.json"),j("data/updates.json")])}
+  catch(e){$("gen").textContent="Données indisponibles";return}
+  $("gen").textContent=UPD.generated?"Dernière vérification : "+new Date(UPD.generated).toLocaleString("fr-FR"):"Aucune vérification encore effectuée";
+  const doms=[...new Set(CAT.map(c=>c.dom))].sort();
+  $("fd").innerHTML='<option value="">Tous les domaines</option>'+doms.map(d=>`<option>${esc(d)}</option>`).join("");
+  render();
+  if(location.hash.startsWith("#u-"))document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+const real=()=>UPD.updates.filter(u=>!u.baseline);
+function render(){
+  const un=real().filter(u=>!READ.has(u.id));
+  $("badge").textContent=un.length?`(${un.length})`:"";
+  try{navigator.setAppBadge&&(un.length?navigator.setAppBadge(un.length):navigator.clearAppBadge())}catch(e){}
+  const card=u=>`<div class="card ${READ.has(u.id)?"":(u.kind==="edition"?"edition":"new")}" id="u-${u.id}">
+    <div>${u.kind==="edition"?'<span class="tag warn">Nouvelle édition possible</span>':u.kind==="source"?'<span class="tag">Source officielle</span>':'<span class="tag bad">Mise à jour</span>'}<span class="tag">${esc(u.dom)}</span></div>
+    <h3 style="margin-top:6px">${esc(u.titre)}</h3><div>${esc(u.title)}</div>
+    <div class="mut">${esc(u.source)} · publié ${fmt(u.pub)} · détecté ${fmt(u.detected)}</div>
+    <div class="row"><a class="btn" href="${esc(u.link)}" target="_blank" rel="noopener" data-r="${u.id}">Ouvrir l'information</a>${READ.has(u.id)?"":`<button class="btn sec" data-r="${u.id}">Marquer lu</button>`}</div></div>`;
+  const all=real();
+  $("p-new").innerHTML=(un.length?`<div class="row" style="margin:0 0 10px"><button class="btn sec" id="allRead">Tout marquer comme lu</button></div>`:"")+
+    (all.length?all.slice(0,100).map(card).join(""):`<div class="card">Aucune nouveauté détectée pour l'instant. Le premier passage sert de référence : les changements ultérieurs apparaîtront ici et vous seront notifiés.</div>`)+
+    (UPD.errors?.length?`<div class="card mut">Avertissement lors de la dernière vérification : ${UPD.errors.length} source(s) injoignable(s).</div>`:"");
+  const q=$("q").value.toLowerCase(),fd=$("fd").value;
+  const flagged=new Set(real().filter(u=>!READ.has(u.id)).map(u=>u.itemId));
+  $("refList").innerHTML=CAT.filter(c=>(!fd||c.dom===fd)&&(!q||JSON.stringify(c).toLowerCase().includes(q))).map(c=>`<div class="card">
+    <div>${flagged.has(c.id)?'<span class="tag bad">Nouveauté</span>':""}<span class="tag">${esc(c.dom)}</span><span class="tag">${esc(c.type)}</span></div>
+    <h3 style="margin-top:6px">${esc(c.titre)}</h3>
+    <div class="mut">Version en vigueur suivie : <b>${esc(c.version||"à renseigner")}</b> · priorité ${esc(c.prio.toLowerCase())} · responsable : ${esc(c.resp)}</div>
+    <div class="row"><a class="btn sec" target="_blank" rel="noopener" href="https://news.google.com/search?q=${encodeURIComponent(c.q)}&hl=fr&gl=BF&ceid=BF:fr">Voir les actualités</a>${c.url?`<a class="btn sec" target="_blank" rel="noopener" href="${esc(c.url)}">Texte officiel</a>`:""}</div></div>`).join("");
+  $("p-src").innerHTML=SRC.map(s=>`<div class="card"><h3>${esc(s.name)}</h3><a class="btn sec" target="_blank" rel="noopener" href="${esc(s.url)}">Ouvrir la source</a></div>`).join("");
+}
+document.addEventListener("click",e=>{
+  const r=e.target.closest("[data-r]");if(r){READ.add(r.dataset.r);saveRead();render()}
+  if(e.target.id==="allRead"){real().forEach(u=>READ.add(u.id));saveRead();render()}
+});
+$("q").oninput=$("fd").onchange=render;
+$("tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;
+  document.querySelectorAll("#tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));
+  ["new","ref","src"].forEach(t=>$("p-"+t).classList.toggle("hide",t!==b.dataset.t))};
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+init();
+</script>
+</body>
+</html>
