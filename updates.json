@@ -1,11 +1,24 @@
 {
- "generated": "2026-12-22T07:37:55.694524+00:00",
- "count_new": 124,
+ "generated": "2026-12-22T07:58:30.087132+00:00",
+ "count_new": 1,
  "errors": [
-  "c19: HTTP Error 429: Too Many Requests",
   "energie: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
  ],
  "updates": [
+  {
+   "id": "0a2f5c737b856c5a",
+   "itemId": "c138",
+   "titre": "Convention-cadre des Nations unies sur les changements climatiques",
+   "dom": "Conventions internationales",
+   "prio": "Élevée",
+   "kind": "news",
+   "strong": false,
+   "title": "Climat : les engagements actuels ne réduiraient les émissions mondiales que de 6% d’ici 2035 (ONU) - AGENCE ECOFIN",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbEdycU5EY29DWDNzMFc0c2ZGTmk4UGg2eXdQcVNWdVlCcnJlenJxa0M3SHNOWG9taHlkZXBIbU8xcEpiNEQ1bmdwYzU1enN6ZHZmRVVPUk9CSXozdzd3bDVBR0p1NDZXUmhZRE1CckpnT0gwX2tJTjFDVklIMzhYYk56d1dqUHU4RmplWmZkYzdod3g4NFdCSzh4V015ZFFybXpteEtzMTdGUS1vdGNmVFlad2VHd193WlR6WVVUQmJaWHZ4eTBNX0Y1S3VfVnREa2cybWpRZ0dJdWtlSFE?oc=5",
+   "source": "AGENCE ECOFIN",
+   "pub": "2026-10-28T07:00:00+00:00",
+   "detected": "2026-12-22T07:57:21.591908+00:00"
+  },
   {
    "id": "83c907dc84e4f80a",
    "itemId": "c5",
