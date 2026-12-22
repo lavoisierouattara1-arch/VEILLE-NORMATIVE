@@ -51,7 +51,7 @@ const saveRead=()=>{try{localStorage.setItem("read",JSON.stringify([...READ]))}c
 const fmt=d=>d?new Date(d).toLocaleDateString("fr-FR"):"—";
 async function j(u){const r=await fetch(u+"?t="+Date.now());if(!r.ok)throw new Error(u);return r.json()}
 async function init(){
-  try{[CAT,SRC,UPD]=await Promise.all([j("data/catalog.json"),j("data/sources.json"),j("data/updates.json")])}
+  try{[CAT,SRC,UPD]=await Promise.all([j("catalog.json"),j("sources.json"),j("updates.json")])}
   catch(e){$("gen").textContent="Données indisponibles";return}
   $("gen").textContent=UPD.generated?"Dernière vérification : "+new Date(UPD.generated).toLocaleString("fr-FR"):"Aucune vérification encore effectuée";
   const doms=[...new Set(CAT.map(c=>c.dom))].sort();
