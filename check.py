@@ -153,4 +153,61 @@ def main():
         state["seen"][it["id"]] = list(seen)[-300:]
         time.sleep(1.5)
 
-    #
+    # 2) Sources officielles : nouveaux liens ou page modifiée
+    for s in sources:
+        try:
+            page = fetch(s["url"])
+        except Exception as e:  # noqa
+            errors.append(f'{s["id"]}: {e}')
+            print("Erreur source", s["id"], e)
+            continue
+        links = links_of(page, s["url"])
+        old = set(state["pages"].get(s["id"], {}).get("links", []))
+        added = [(u, t) for u, t in links.items() if u not in old]
+        state["pages"][s["id"]] = {"links": list(links)[:1500], "checked": now().isoformat()}
+        if not old:
+            continue  # première observation : référence de départ
+        for u, t in added[:15]:
+            new.append(dict(id=key(u), itemId="src:" + s["id"], titre=s["name"], dom="Sources officielles",
+                            prio="Élevée", kind="source", strong=True, title=t, link=u, source=s["name"],
+                            pub=now().isoformat(), detected=now().isoformat()))
+
+    known = {u["id"] for u in updates}
+    new = [n for n in new if n["id"] not in known]
+
+    # 3) Notifications (rien lors de la toute première exécution : simple référence de départ)
+    if first_run:
+        if state["seen"] or state["pages"]:
+            push("Veille initialisée", f"{len(catalog)} textes et {len(sources)} sources sont surveillés. "
+                 "Vous serez notifié des prochaines nouveautés.", SITE_URL or None, 2, ("white_check_mark",))
+        else:
+            print("Aucune donnée récupérée : la référence de départ sera refaite à la prochaine exécution.")
+        for n in new:
+            n["baseline"] = True
+    elif new:
+        ordered = sorted(new, key=lambda n: (n["kind"] != "edition", n["kind"] != "source", n["prio"] != "Très élevée"))
+        # notification individuelle seulement si le texte exact est cité (ou source officielle / nouvelle édition) ;
+        # les actualités plus vagues sont regroupées dans une seule notification récapitulative
+        direct = [n for n in ordered if n["strong"] or n["kind"] != "news"]
+        for n in direct[:MAX_PUSH]:
+            label = {"edition": "Nouvelle édition possible", "source": "Source officielle", "news": "Mise à jour"}[n["kind"]]
+            push(f"{label} – {n['titre'][:70]}", n["title"], n["link"],
+                 4 if n["kind"] == "edition" or n["prio"] == "Très élevée" else 3,
+                 ("rotating_light",) if n["kind"] == "edition" else ("bell",))
+        rest = len(ordered) - min(len(direct), MAX_PUSH)
+        if rest > 0:
+            push("Veille réglementaire", f"{rest} autre(s) nouveauté(s) à consulter dans le tableau de bord.", SITE_URL or None)
+
+    updates = (new + updates)[:KEEP]
+    STATE.parent.mkdir(exist_ok=True)
+    STATE.write_text(json.dumps(state, ensure_ascii=False), encoding="utf-8")
+    UPDATES.write_text(json.dumps({"generated": now().isoformat(), "count_new": len(new),
+                                   "errors": errors[:20], "updates": updates}, ensure_ascii=False, indent=1),
+                       encoding="utf-8")
+    print(f"{len(new)} nouveauté(s), {len(errors)} erreur(s).")
+    if errors:
+        print("Avertissements :", errors[:5])
+
+
+if __name__ == "__main__":
+    main()
