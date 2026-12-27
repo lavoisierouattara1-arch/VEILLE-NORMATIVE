@@ -1,7 +1,14 @@
 {
- "generated": "2026-12-26T06:54:52.036183+00:00",
- "count_new": 6,
+ "generated": "2026-12-27T07:02:00.636747+00:00",
+ "count_new": 0,
  "errors": [
+  "c0: HTTP Error 503: Service Unavailable",
+  "c1: HTTP Error 503: Service Unavailable",
+  "c2: HTTP Error 503: Service Unavailable",
+  "c3: HTTP Error 503: Service Unavailable",
+  "c4: HTTP Error 503: Service Unavailable",
+  "c5: HTTP Error 503: Service Unavailable",
+  "Google Actualités ne répond plus : vérification des actualités interrompue, réessai à la prochaine exécution.",
   "energie: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
  ],
  "updates": [
